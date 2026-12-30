@@ -1,0 +1,6 @@
+# SNS Alert
+
+- Amazon EventBridge watches the Glue Workflow
+- On Glue Job 2 success or failure, EventBridge triggers SNS
+- Amazon SNS publishes the alert to email subscribers
+- Email contains job status, details and run ID
