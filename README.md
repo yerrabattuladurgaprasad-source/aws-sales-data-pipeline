@@ -15,7 +15,7 @@ CSV / MySQL → S3 Bronze → Glue ETL → S3 Silver → Glue ETL → S3 Gold �
 
 ## Dashboard
 City-wise total sales and average order value charts created in Excel.
-![Dashboard](dashboard.png)
+![Dashboard](Dashboard.png.png)
 
 
 ## Alert
