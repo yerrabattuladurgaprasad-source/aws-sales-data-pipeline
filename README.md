@@ -15,6 +15,7 @@ CSV / MySQL → S3 Bronze → Glue ETL → S3 Silver → Glue ETL → S3 Gold �
 
 ## Dashboard
 City-wise total sales and average order value charts created in Excel.
+- [Excel Dashboard](sales-dashboard.xlsx) - City-wise total sales analysis
 
 ## Alert
 When the Glue job succeeds, an SNS email notification is sent automatically.
