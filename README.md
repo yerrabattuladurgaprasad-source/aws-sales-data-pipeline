@@ -12,6 +12,7 @@ CSV / MySQL → S3 Bronze → Glue ETL → S3 Silver → Glue ETL → S3 Gold �
 - Amazon Athena (SQL queries)
 - Amazon SNS (email alert on Glue job success)
 - AWS IAM
+- AWS Lambda (triggers glue workflow)
 
 ## Dashboard
 City-wise total sales and average order value charts created in Excel.
@@ -35,7 +36,7 @@ When the Glue job succeeds, an SNS email notification is sent automatically.
 
 ## Project Structure
 
-- `lambda.py` - Lambda function code
+- `lambda_function.py` - Lambda function code
 - `glue_jobs/` - Glue ETL job scripts
 - `queries/` - Athena SQL queries
 - `architecture of sales.jpeg` - Architecture diagram
