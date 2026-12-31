@@ -4,7 +4,7 @@ End-to-end sales data pipeline built on AWS.
 
 ## Architecture
 CSV / MySQL → S3 Bronze → Glue ETL → S3 Silver → Glue ETL → S3 Gold → Athena → Excel Dashboard
-![Architecture](architecture%20of%20sales.jpeg)
+![Architecture](architecture.jpeg)
 
 ## AWS Services Used
 - Amazon S3 (Bronze, Silver, Gold layers)
