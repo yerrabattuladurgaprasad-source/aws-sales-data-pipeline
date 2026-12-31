@@ -39,5 +39,5 @@ When the Glue job succeeds, an SNS email notification is sent automatically.
 - `lambda_function.py` - Lambda function code
 - `glue_jobs/` - Glue ETL job scripts
 - `queries/` - Athena SQL queries
-- `architecture of sales.jpeg` - Architecture diagram
+- `architecture .jpeg` - Architecture diagram
 - `Dashboard.png.png` - Excel dashboard screenshot
