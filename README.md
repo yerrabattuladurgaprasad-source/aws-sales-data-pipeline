@@ -16,7 +16,7 @@ CSV / MySQL → S3 Bronze → Glue ETL → S3 Silver → Glue ETL → S3 Gold �
 
 ## Dashboard
 City-wise total sales and average order value charts created in Excel.
-![Dashboard](Dashboard.png)
+![Dashboard](dashboard.png)
 
 
 ## Alert
@@ -40,4 +40,4 @@ When the Glue job succeeds, an SNS email notification is sent automatically.
 - `glue_jobs/` - Glue ETL job scripts
 - `queries/` - Athena SQL queries
 - `architecture .jpeg` - Architecture diagram
-- `Dashboard.png` - Excel dashboard screenshot
+- `dashboard.png` - Excel dashboard screenshot
