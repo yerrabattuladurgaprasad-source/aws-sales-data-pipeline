@@ -20,3 +20,23 @@ City-wise total sales and average order value charts created in Excel.
 
 ## Alert
 When the Glue job succeeds, an SNS email notification is sent automatically.
+
+## How The Pipeline Works
+
+1. Daily sales CSV file is uploaded to the S3 Bronze bucket.
+2. S3 event triggers the Lambda function.
+3. Lambda validates the file and starts Glue Job 1.
+4. Glue Job 1 cleans the data and stores it in S3 Silver in Parquet format.
+5. Glue Job 2 creates city-wise aggregated data and stores it in S3 Gold.
+6. Glue Data Catalog stores the table schema.
+7. Athena is used to query the Gold data using SQL.
+8. Query results are connected to Excel to build the dashboard.
+9. EventBridge detects Glue job success and SNS sends an email alert.
+
+## Project Structure
+
+- `lambda.py` - Lambda function code
+- `glue_jobs/` - Glue ETL job scripts
+- `queries/` - Athena SQL queries
+- `architecture of sales.jpeg` - Architecture diagram
+- `Dashboard.png.png` - Excel dashboard screenshot
